@@ -14,7 +14,7 @@ Este projeto é uma aplicação web desenvolvida para gerenciar e visualizar bri
 
 1. Clone o repositório:
 ```bash
-git clone [URL_DO_REPOSITÓRIO]
+git clone https://github.com/idhelsi/Briefing-Marca.git
 ```
 
 2. Instale as dependências:
@@ -22,12 +22,12 @@ git clone [URL_DO_REPOSITÓRIO]
 npm install
 ```
 
-3. Rum Tailwind
+3. Run Tailwind
 ```
 npx @tailwindcss/cli -i ./public/assets/css/input.css -o ./public/assets/css/output.css --watch
 ```
 
-4. rum typescript
+4. run TypeScript
 ```
 tsc -w
 ```
